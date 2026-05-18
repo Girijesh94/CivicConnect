@@ -1,0 +1,52 @@
+# UnityAction - Phase 1 Complete 🚀
+
+I've successfully completed Phase 1 of the **UnityAction** project! We now have a robust foundation with a separate frontend and backend, stunning UI, and essential core features.
+
+## What Was Built
+
+### 1. Backend Architecture (`/backend`)
+- **Node.js & Express**: Set up a robust server architecture.
+- **MongoDB Integration**: Configured database connection using Mongoose.
+- **Data Models**: Created schemas for `User` and `Initiative`.
+- **Authentication**: Implemented secure registration and login using `bcrypt` and `jsonwebtoken` (JWT).
+- **REST APIs**: Built endpoints for fetching, creating, and joining initiatives.
+
+### 2. Frontend Application (`/frontend`)
+- **Next.js App Router**: Initialized the project with the modern App Router, TypeScript, and Tailwind CSS.
+- **State Management**: Integrated `zustand` to manage the user's authentication state globally across the app.
+- **Stunning UI**: 
+  - Built a dynamic **Landing Page** with Framer Motion animations, gradients, and a clear call-to-action.
+  - Created beautiful and responsive **Authentication Pages** (Login & Register).
+  - Developed the **Initiative Feed Page** to display a list of community projects fetched directly from the backend.
+  - Added a global, fixed **Navbar** for easy navigation and user session management.
+
+## How to Run Locally
+
+You will need two terminals to run the frontend and backend simultaneously.
+
+### Terminal 1: Run the Backend
+```bash
+cd backend
+npm install
+npm run start (or node server.js)
+```
+> [!NOTE]
+> The backend requires a running MongoDB instance. By default, it looks for `mongodb://localhost:27017/unityaction`.
+
+### Terminal 2: Run the Frontend
+```bash
+cd frontend
+npm install
+npm run dev
+```
+> [!TIP]
+> Open [http://localhost:3000](http://localhost:3000) in your browser to view the application!
+
+## Next Steps (Phase 2 & Beyond)
+
+Now that Phase 1 is complete, we are ready to move on to Phase 2, which includes:
+- **Join System & Participant Management**: Allowing users to officially join and manage their volunteer status.
+- **Profile Page**: Creating a user dashboard to show joined and created initiatives.
+- **Comments & Discussions**: Implementing the Socket.io real-time chat for each initiative.
+
+Let me know when you are ready to proceed to Phase 2!

@@ -1,0 +1,11 @@
+# Phase 1: Authentication & Initiative Feed
+
+- [x] Initialize `frontend` Next.js application with Tailwind CSS and Framer Motion.
+- [x] Initialize `backend` Node.js/Express application.
+- [x] Setup backend foundation (Express server, MongoDB connection).
+- [x] Implement Backend Auth Routes (Register, Login with JWT).
+- [x] Implement Backend Initiative Routes (CRUD for Initiatives).
+- [x] Build Frontend Foundation (Global Styles, Navbar, Layout).
+- [x] Build Frontend Landing Page (Hero, Features).
+- [x] Build Frontend Authentication Pages (Login, Register).
+- [x] Build Frontend Initiative Feed (Displaying initiatives from backend).

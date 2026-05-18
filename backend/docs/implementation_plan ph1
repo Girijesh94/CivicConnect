@@ -1,0 +1,56 @@
+# Goal Description
+
+The goal is to build **UnityAction**, a full-stack web platform designed to help people create community initiatives and collaborate with volunteers to solve real-world local problems. The platform acts as a hybrid of Reddit, Discord, Trello, and volunteer coordination systems.
+
+The project will be built with:
+- **Frontend**: Next.js, Tailwind CSS, Framer Motion
+- **Backend**: Node.js, Express.js, MongoDB
+- **Real-Time**: Socket.io
+- **Media**: Cloudinary (for image uploads)
+
+> [!NOTE]
+> This is a large-scale project with multiple phases. As per your requirements, we will follow the suggested development order, starting with Phase 1.
+
+## User Review Required
+
+> [!IMPORTANT]
+> Since this is a comprehensive full-stack application, I will set up the project in two separate directories: `frontend` (for Next.js) and `backend` (for Express.js/Socket.io). Please confirm if this structure works for you.
+
+## Open Questions
+
+1. **Next.js Router:** Should we use the modern App Router (`app/`) or the traditional Pages Router (`pages/`) for the Next.js frontend? I recommend the App Router for new projects.
+2. **Database Hosting:** Should we use a local MongoDB instance or MongoDB Atlas (cloud)? I can set it up to use a `.env` variable so you can provide your own connection string.
+3. **Phase Execution:** Should we execute Phase 1 immediately after your approval, or do you want me to bootstrap both the frontend and backend skeleton first?
+
+## Proposed Changes
+
+### Phase 1: Foundation & Initiative Feed
+We will begin by building the foundation of the application and implementing Phase 1 features:
+
+1. **Project Setup:**
+   - Initialize `frontend` Next.js application with Tailwind CSS and Framer Motion.
+   - Initialize `backend` Node.js/Express application.
+   - Set up standard configuration files (ESLint, Prettier, `.gitignore`).
+
+2. **Backend (Node.js/Express.js):**
+   - Configure MongoDB connection using Mongoose.
+   - Create Models: `User` and `Initiative`.
+   - Implement Auth Routes (`/api/auth/register`, `/api/auth/login`).
+   - Implement Initiative CRUD Routes (`GET /api/initiatives`, `POST /api/initiatives`, etc.).
+   - Set up JWT authentication middleware.
+
+3. **Frontend (Next.js):**
+   - Create a stunning, dynamic Landing Page with modern typography, smooth gradients, and micro-animations.
+   - Build Authentication pages (`/login`, `/register`).
+   - Build the Initiative Feed UI to display existing community initiatives.
+   - Implement Context/Zustand for state management (for auth state).
+
+## Verification Plan
+
+### Automated Tests
+- Validate API endpoints for Authentication and Initiative CRUD operations using server-side testing or API client requests.
+
+### Manual Verification
+- Run the frontend (`npm run dev`) and backend servers locally.
+- Verify that a user can register, log in, and view the initiative feed.
+- Ensure the UI feels premium, responsive, and visually impressive in accordance with modern web design principles.
