@@ -30,8 +30,13 @@ export default function Navbar() {
               Explore
             </Link>
             {user ? (
-              <div className="flex items-center space-x-4">
-                <span className="text-sm font-medium text-gray-700">Hi, {user.name}</span>
+              <div className="flex items-center space-x-6">
+                <Link href="/profile" className="text-sm font-medium text-gray-700 hover:text-blue-600 transition-colors flex items-center gap-2">
+                  <div className="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center text-blue-700 font-bold">
+                    {user.name.charAt(0)}
+                  </div>
+                  <span className="hidden sm:inline">Profile</span>
+                </Link>
                 <button 
                   onClick={logout}
                   className="text-sm font-medium text-red-600 hover:text-red-700 transition-colors"

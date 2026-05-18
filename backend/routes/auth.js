@@ -62,4 +62,29 @@ router.post('/login', async (req, res) => {
   }
 });
 
+const auth = require('../middleware/auth');
+const Initiative = require('../models/Initiative');
+
+// Get Profile
+router.get('/profile', auth, async (req, res) => {
+  try {
+    const user = await User.findById(req.user.id).select('-password');
+    if (!user) {
+      return res.status(404).json({ message: 'User not found' });
+    }
+
+    const createdInitiatives = await Initiative.find({ creator: req.user.id }).sort({ createdAt: -1 });
+    const joinedInitiatives = await Initiative.find({ participants: req.user.id }).sort({ createdAt: -1 });
+
+    res.json({
+      user,
+      createdInitiatives,
+      joinedInitiatives
+    });
+  } catch (err) {
+    console.error(err.message);
+    res.status(500).send('Server error');
+  }
+});
+
 module.exports = router;

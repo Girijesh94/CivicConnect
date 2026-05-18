@@ -1,0 +1,10 @@
+# Phase 2: Join System, Profile & Comments
+
+- [x] Update `Initiative` model with `comments` schema in backend.
+- [x] Add `GET /api/auth/profile` route in backend to fetch user data + joined/created initiatives.
+- [x] Add `POST /api/initiatives/:id/comments` route in backend.
+- [x] Build Frontend Initiative Detail Page (`/initiatives/[id]`).
+- [x] Implement Join System UI (Join/Leave buttons).
+- [x] Implement Comments UI on Initiative Detail Page.
+- [x] Build Frontend Profile Page (`/profile`) with tabs for Created and Joined initiatives.
+- [x] Build Frontend Initiative Creation Form (`/initiatives/create`).
